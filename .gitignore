@@ -1,3 +1,5 @@
 .env
 .DS_Store
 *.log
+
+backend/src/main/resources/secrets.properties
