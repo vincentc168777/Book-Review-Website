@@ -87,11 +87,12 @@ public class GoogleBooksService {
     }
 
     private String cleanCover(ImageLinks links) {
-        if (links == null || links.thumbnail() == null) return null;
-        return links.thumbnail()
-                .replace("http://", "https://")
-                .replace("&edge=curl", "");
-    }
+    if (links == null || links.thumbnail() == null) return null;
+    return links.thumbnail()
+            .replace("http://", "https://")
+            .replace("&edge=curl", "")
+            .replaceAll("zoom=\\d", "zoom=0");
+}
 
     private String pickIsbn(List<Identifier> ids) {
         if (ids == null) return null;
