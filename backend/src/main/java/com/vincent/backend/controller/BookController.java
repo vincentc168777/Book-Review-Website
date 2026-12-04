@@ -5,6 +5,7 @@ import com.vincent.backend.model.Book;
 import com.vincent.backend.repository.BookRepository;
 import com.vincent.backend.service.BookService;
 import java.util.Map;
+import java.util.List;
 import org.springframework.data.domain.Page;
 import org.springframework.data.domain.PageRequest;
 import org.springframework.http.HttpStatus;
@@ -41,5 +42,10 @@ public class BookController {
         return bookRepository.findById(id)
                 .map(BookResponse::from)
                 .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND, "Book not found"));
+    }
+
+    @GetMapping("/genres")
+    public List<String> genres() {
+        return bookService.genres();
     }
 }

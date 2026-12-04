@@ -43,4 +43,9 @@ public class BookService {
         List<Book> books = mongo.find(query.with(pageable), Book.class);
         return PageableExecutionUtils.getPage(books, pageable, () -> total);
     }
+
+    public List<String> genres() {
+    return mongo.findDistinct(new Query(), "genres", Book.class, String.class)
+            .stream().sorted().toList();
+}
 }
