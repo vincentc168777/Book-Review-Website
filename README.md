@@ -2,7 +2,6 @@
 
 A full-stack book review web app. Browse and search a catalog of books, read reviews, and post your own ratings. The backend is a Spring Boot REST API backed by MongoDB, and the frontend is a React single-page app.
 
-> **Status: work in progress.** Authentication, automated tests, and deployment are still on the roadmap (see below). Reviews currently use a temporary "acting as" user instead of real accounts.
 
 <img width="1206" height="824" alt="image" src="https://github.com/user-attachments/assets/536194a0-bbed-4a2e-88c2-d8c63e148f53" />
 
